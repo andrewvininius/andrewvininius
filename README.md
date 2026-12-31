@@ -14,7 +14,7 @@
   <a href="mailto:aandrew.vinicius.costa@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 **Back-end**
 
